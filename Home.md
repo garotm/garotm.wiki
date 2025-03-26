@@ -1,6 +1,10 @@
 # GAROT CONKLIN
 **DevOps Engineering Leader & Cloud Infrastructure Expert**  
-[LinkedIn](https://www.linkedin.com/in/garot-conklin/) | [GitHub](https://github.com/garotm) | [GitHub Org](https://github.com/fleXRPL)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/garotconklin)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/garotm)
+[![Organization](https://img.shields.io/badge/Organization-fleXRPL-181717?style=for-the-badge&logo=github)](https://github.com/fleXRPL)
+
 
 ---
 
