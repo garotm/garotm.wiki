@@ -100,6 +100,12 @@ Agile, ITIL, DevOps, SRE, GitOps, SDLC, Information Security
 
 ---
 
+## EDUCATION
+
+Computer Information Systems - [SUNY Niagara](https://sunyniagara.edu/)
+
+---
+
 ## GITHUB CONTRIBUTIONS
 
 * **Organization:** [fleXRPL](https://github.com/fleXRPL) - Cloud-native infrastructure automation tools and DevOps utilities
