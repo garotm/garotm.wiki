@@ -11,6 +11,7 @@
 
 ### Contact
 ✉️ Open to opportunities and collaboration in cloud infrastructure, AI, automation, and DevOps engineering.
+
 📝 For inquiries, reach out via GitHub or LinkedIn messaging.
 
 © 2025 Garot Conklin. All rights reserved.
