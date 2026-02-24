@@ -25,9 +25,16 @@ Innovative DevOps Engineering Leader with 15+ years of experience architecting s
 
 ## PROFESSIONAL EXPERIENCE
 
+### Baylor Genetics
+**Senior Manager of DevOps Engineering** | *May 2025 - Present*
+* Built and lead a high-performing DevOps team of onshow/offshore engineers, implementing Agile methodologies for improved workflow efficiency and platform engineering support
+* Designed and deployed a centralized CI/CD pipeline incorporating infrastructure-as-code principles, reducing deployment times by 40%, enhancing system reliability, and template reuse
+* Orchestrated automation strategies using Azure DevOps, PowerShell, and containerization technologies, eliminating 75% of manual processes
+* Built and implemented comprehensive observability solutions across hybrid environments using a centralized OTEL collection cluster
+
 ### GIA
-**DevOps Engineering Manager** | *May 2022 - Present*
-* Built and lead a high-performing DevOps team of 15-20 engineers, implementing Agile methodologies and ITIL framework for improved workflow efficiency and service delivery
+**DevOps Engineering Manager** | *May 2022 - May 2025*
+* Built and lead a high-performing DevOps team of 15-20 engineers, implementing Agile methodologies and ITIL frameworks for improved workflow efficiency and service delivery
 * Designed and deployed an enterprise-wide CI/CD pipeline incorporating infrastructure-as-code principles, reducing deployment times by 40% and enhancing system reliability
 * Orchestrated automation strategies using Python and containerization technologies, eliminating 75% of manual processes
 * Established SRE best practices and implemented comprehensive observability solutions across cloud environments
